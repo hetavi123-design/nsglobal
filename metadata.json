@@ -1,0 +1,7 @@
+{
+  "name": "Neem Sai Global - Premium Indian Spices",
+  "description": "An elegant export-oriented spice marketplace for Neem Sai Global, featuring multi-lingual support (English & Arabic) and an AI spice assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
